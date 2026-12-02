@@ -4,9 +4,9 @@
 
 1,000 real .tv one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [58,709 names on .tv](https://unique.domains/tld/tv); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [61,633 names on .tv](https://unique.domains/tld/tv); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-47,193 one-word .tv names are free to register today. Cheapest first year $24.98 at Spaceship, renewal $24.98 there. 42 .tv sales in the last 12 months, median $2,875.
+49,633 one-word .tv names are free to register today. Cheapest first year $24.98 at Spaceship, renewal $24.98 there. 42 .tv sales in the last 12 months, median $2,875.
 
 Live page: [unique.domains/tld/tv](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_tv_oneword_domains&utm_content=top_tld_page)
 
@@ -32,12 +32,17 @@ The first 20 rows of the file, in the file's order.
 
 | domain          | status    | purchase_price | renewal_price | attractiveness | demand | length |
 | --------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
+| dopant.tv       | available | $26.25         | $26.25        | high           | low    | 6      |
 | torchwood.tv    | available | $26.99         | $26.99        | high           | low    | 9      |
 | meeter.tv       | available | $26.99         | $26.99        | medium         | low    | 6      |
+| customizer.tv   | available | $24.98         | $24.98        | high           | low    | 10     |
 | urbanity.tv     | available | $29.98         | $40.98        | high           | low    | 8      |
 | turtleneck.tv   | available | $25            | $25           | high           | low    | 10     |
 | checkered.tv    | available | $24.98         | $24.98        | high           | low    | 9      |
 | scissortail.tv  | available | $26.99         | $26.99        | high           | low    | 11     |
+| harvestman.tv   | available | $24.98         | $24.98        | high           | low    | 10     |
+| sproglet.tv     | available | $24.98         | $24.98        | high           | low    | 8      |
+| communitas.tv   | available | $24.98         | $24.98        | high           | low    | 10     |
 | congregation.tv | resell    | —              | —             | high           | low    | 12     |
 | effectuate.tv   | available | $26.99         | $26.99        | high           | low    | 10     |
 | evrything.tv    | available | $25            | $25           | medium         | low    | 9      |
@@ -47,11 +52,6 @@ The first 20 rows of the file, in the file's order.
 | opsin.tv        | available | $26.99         | $26.99        | high           | low    | 5      |
 | berserk.tv      | available | —              | —             | high           | low    | 7      |
 | toxicologist.tv | available | $26.99         | $26.99        | high           | low    | 12     |
-| sextic.tv       | available | $26.25         | $26.25        | high           | low    | 6      |
-| iron.tv         | available | —              | —             | high           | low    | 4      |
-| mazeltov.tv     | available | $26.25         | $26.25        | high           | low    | 8      |
-| roof.tv         | resell    | —              | —             | high           | low    | 4      |
-| dried.tv        | available | $24.98         | $24.98        | high           | low    | 5      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 26,438 names in the live list today.
+- The files hold 1,000 rows of the 29,755 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
