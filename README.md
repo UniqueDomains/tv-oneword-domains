@@ -4,9 +4,9 @@
 
 1,000 real .tv one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [65,416 names on .tv](https://unique.domains/tld/tv); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [69,003 names on .tv](https://unique.domains/tld/tv); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-52,990 one-word .tv names are free to register today. Cheapest first year $24.98 at Spaceship, renewal $24.98 there. 42 .tv sales in the last 12 months, median $2,875.
+56,231 one-word .tv names are free to register today. Cheapest first year $24.98 at Spaceship, renewal $24.98 there. 42 .tv sales in the last 12 months, median $2,875.
 
 Live page: [unique.domains/tld/tv](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_tv_oneword_domains&utm_content=top_tld_page)
 
@@ -49,9 +49,9 @@ The first 20 rows of the file, in the file's order.
 | evrything.tv    | available | $25            | $25           | medium         | low    | 9      |
 | whorls.tv       | available | $26.99         | $26.99        | medium         | low    | 6      |
 | biographer.tv   | available | $29.98         | $40.98        | high           | low    | 10     |
+| univoltine.tv   | available | $24.98         | $24.98        | high           | low    | 10     |
 | medication.tv   | available | —              | —             | high           | low    | 10     |
 | opsin.tv        | available | $26.99         | $26.99        | high           | low    | 5      |
-| berserk.tv      | available | —              | —             | high           | low    | 7      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 32,820 names in the live list today.
+- The files hold 1,000 rows of the 34,476 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
