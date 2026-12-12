@@ -1,14 +1,14 @@
-# 79,295 Available One-Word .tv Domains
+# 82,513 Available One-Word .tv Domains
 
-79,295 one-word .tv names are free to register today. Cheapest first year $24.98 at Spaceship, renewal $24.98 there. 45 .tv sales in the last 12 months, median $2,750.
+82,513 one-word .tv names are free to register today. Cheapest first year $24.98 at Spaceship, renewal $24.98 there. 45 .tv sales in the last 12 months, median $2,750.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_tv_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 79,295 names at unique.domains/tld/tv](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_tv_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/tv-oneword-domains/raw/main/tv.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/tv-oneword-domains/raw/main/tv.json) • [.com list (8,374 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (58,406 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,161)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/tv-oneword-domains/stargazers)
+**[See all 82,513 names at unique.domains/tld/tv](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_tv_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/tv-oneword-domains/raw/main/tv.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/tv-oneword-domains/raw/main/tv.json) • [.com list (9,041 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (61,014 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,161)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/tv-oneword-domains/stargazers)
 
 **How many one-word .tv domains are still available?**
 
-79,295 of the 92,750 .tv names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+82,513 of the 96,030 .tv names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .tv domain cost?**
 
@@ -41,7 +41,7 @@ The first 20 names of the file in alphabetical order.
 | domain          | status    | purchase_price | renewal_price | demand | length |
 | --------------- | --------- | -------------- | ------------- | ------ | ------ |
 | abdominize.tv   | available | $24.98         | $24.98        | low    | 10     |
-| abides.tv       | available | $26.99         | $26.99        | low    | 6      |
+| abides.tv       | available | $24.98         | $24.98        | low    | 6      |
 | abiyuch.tv      | available | $26.99         | $26.99        | low    | 7      |
 | ableist.tv      | available | $24.98         | $24.98        | low    | 7      |
 | abysmally.tv    | available | $26.99         | $26.99        | low    | 9      |
@@ -55,11 +55,11 @@ The first 20 names of the file in alphabetical order.
 | acrostical.tv   | available | $25            | $25           | low    | 10     |
 | adeptly.tv      | available | $25            | $25           | low    | 7      |
 | adroitly.tv     | available | $24.98         | $24.98        | low    | 8      |
-| adulate.tv      | available | $25            | $25           | low    | 7      |
 | aerobiosis.tv   | available | $29.98         | $40.98        | low    | 10     |
 | agnosia.tv      | available | $24.98         | $24.98        | low    | 7      |
 | ailourophile.tv | available | $26.25         | $26.25        | low    | 12     |
 | aleshop.tv      | available | $26.99         | $26.99        | low    | 7      |
+| alfalfa.tv      | available | $24.98         | $24.98        | low    | 7      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 60,524 names in the live list today.
+- The files hold 1,000 rows of the 63,230 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
