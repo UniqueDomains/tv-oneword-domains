@@ -1,14 +1,14 @@
-# 146,502 Available One-Word .tv Domains
+# 152,501 Available One-Word .tv Domains
 
-146,502 one-word .tv names are free to register today. Cheapest first year $24.98 at Spaceship, renewal $24.98 there. 47 .tv sales in the last 12 months, median $2,750.
+152,501 one-word .tv names are free to register today. Cheapest first year $24.98 at Spaceship, renewal $24.98 there. 47 .tv sales in the last 12 months, median $2,750.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_tv_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 146,502 names at unique.domains/tld/tv](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_tv_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/tv-oneword-domains/raw/main/tv.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/tv-oneword-domains/raw/main/tv.json) • [.com list (27,911 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (109,997 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,201)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/tv-oneword-domains/stargazers)
+**[See all 152,501 names at unique.domains/tld/tv](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_tv_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/tv-oneword-domains/raw/main/tv.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/tv-oneword-domains/raw/main/tv.json) • [.com list (30,662 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (110,468 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,199)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/tv-oneword-domains/stargazers)
 
 **How many one-word .tv domains are still available?**
 
-146,502 of the 161,284 .tv names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+152,501 of the 167,348 .tv names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .tv domain cost?**
 
@@ -44,7 +44,7 @@ The first 20 names of the file in alphabetical order.
 | abiyuch.tv      | available | $26.99         | $26.99        | low    | 7      |
 | abstinential.tv | available | $24.98         | $24.98        | low    | 12     |
 | acarpous.tv     | available | $25            | $25           | low    | 8      |
-| accentuated.tv  | available | $26.25         | $26.25        | low    | 11     |
+| accentuated.tv  | available | $26.99         | $26.99        | low    | 11     |
 | accipitrary.tv  | available | $25            | $25           | low    | 11     |
 | accouterment.tv | available | $26.25         | $26.25        | low    | 12     |
 | accoutrement.tv | available | $24.98         | $24.98        | low    | 12     |
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 97,997 names in the live list.
+- The files hold 1,000 rows of the 125,996 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
